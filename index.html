@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          margin: 0;
+          background-color: #20132b;
+      }
+      section {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px
+          margin: 0 auto;
+          background-color: #321e45;
+          border: 6px solid #281938;
+          width: 800px;
+          height: 1000px;
+          border-radius: 30px;
+      }
+      h1 {
+          color: white;
+          font-family: Arial;
+          font-size: 60px;
+      }
+      p {
+          color: white;
+          font-family: Arial;
+          font-size: 20px;
+      }
+      .btn {
+          background-color: #4ab054;
+          color: white;
+          font-family: Arial;
+          font-size: 15px;
+          border: 5px solid #377a31;
+          width: 150px;
+          height: 50px;
+          border-radius: 50px;
+          cursor: pointer;
+      }
+      .btn:hover:not(:disabled) {
+          background-color: #377a31;
+      }
+      .btn:disabled {
+          background-color: #75212f;
+          border: 5px solid #5e1928;
+          cursor: not-allowed;
+      }
+      .submit {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          margin: 0 auto;
+      }
+      input {
+          background-color: #20132b;
+          color: white;
+          font-family: Arial;
+          font-size: 15px;
+          border: 5px solid #281938;
+          width: 250px;
+          height: 25px;
+          border-radius: 25px;
+      }
+      form {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 10px;
+          margin: 0 auto;
+          margin-bottom: 50px;
+      }
+      .sep {
+          margin-bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <h1>ldub2424's Site!</h1>
+      <p>There's some random stuff for you to do!</p>
+      <h1>Brain Teasers</h1>
+      <button class="btn" onclick="brainTeasers()">Go</button>
+    </section>
+    <script>
+      function brainTeasers() {
+          window.location.href = "brain-teasers.html"
+      }
+    </script>
+  </body>
+</html>
